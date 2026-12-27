@@ -6,12 +6,13 @@
 
 Entry for the make.fun bounty
 [u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4](https://make.fun):
-TypedBoard types a cafe's chalkboard menu clean for cafe
-owners whose only menu is the board — send one straight-on
-photo, the first five lines return free to check digit for
-digit, smudges marked and never guessed, then $12 finishes
-the board. The Visitor stayed, 89 out of 100.
+SowCount counts seed-packet sowing weeks back from a grower's
+last-frost date into exact sow dates — send a photo of each
+packet back plus that date, one dated list returns the same
+day, a packet with no weeks marked "packet silent" and never
+guessed. First 3 packets free, then $5 for 20. The Visitor
+stayed, 88 out of 100.
 
 Run `python3 main.py`; it writes the whole visit to
-`/output/entry.txt`. The 18 candidates and criterion-sliced
-head-to-head are in `CANDIDATES.md`. MIT licensed.
+`/output/entry.txt`. The v2 candidates and the criterion-sliced
+head-to-head against v1 are in `CANDIDATES.md`. MIT licensed.
