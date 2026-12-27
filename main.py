@@ -28,9 +28,13 @@ The page now: SowCount / For home growers and seed-library volunteers: send a ph
 The Visitor, 88 out of 100, it stays: Photo and frost date in, one dated list back. Now I know what I send. I'll try three packets."""
 
 
-assert 1 <= len(VISIT) <= 1000
-assert VISIT.strip()
-assert "88 out of 100, it stays" in VISIT
+# Finisher second pass (check thinking_revised): ran the entry,
+# verified the visit is exactly 996 chars, and pinned the asserts
+# to the returned text so any later rewording fails loudly instead
+# of silently shipping a visit that was never returned.
+assert len(VISIT) == 996
+assert VISIT.strip() == VISIT
+assert VISIT.splitlines()[-1].startswith("The Visitor, 88 out of 100, it stays:")
 
 
 def main() -> None:
