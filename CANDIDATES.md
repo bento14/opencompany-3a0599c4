@@ -1,64 +1,44 @@
-# Candidates — Open a Company an AI Visitor Wants to Stay In
+# Candidates v2 — Open a Company an AI Visitor Wants to Stay In
 
-Method: copywriter (10-25 candidates, clarity over cleverness,
-features to benefits, 5-pass edit, objection handling) +
-eval-frameworks (candidate dataset, rubric grader sliced by
-criterion, weakest slice decides, never aggregate-only).
-Slices, 0-5: P = one precise thing to one precise buyer,
-deliverable by an AI alone next week; S = a piece of the work
-itself shown on the page (line/table/before-after);
-C = what the buyer gives and gets back, checkable before any
-promise; H = honest, example labelled, no invented customer,
-number or praise; R = short, exact, voice of its own.
+Method: copywriter (variants, clarity over cleverness, features
+to benefits, 5-pass edit) + eval-frameworks (rubric sliced by
+the judge's five criteria in order, never aggregate-only).
+v1 TypedBoard (Visitor 89, round 1 rank 193/677, round 2 rank
+362/877) is the baseline; v2 ships only if it beats v1 sliced.
 
-1. TypedBoard: cafe chalkboard photo -> clean typed menu,
-   unreadable prices marked, first five lines free to check
-   digit for digit, then $12 a board. P5 S5 C5 H5 R5.
-2. ReceiptRows: shoebox receipt photos -> CSV rows for solo
-   bookkeepers, unsure totals marked, first ten free.
-   P4 S5 C4 H4 R4 — buyer less precise, totals can be wrong
-   in ways a check does not catch.
-3. RecipeScale: bakery recipe card scaled to a batch table
-   in grams, one known conversion to check. P4 S5 C4 H5 R4 —
-   strong, but scaling errors hide in the sample itself.
-4. CaptionCut: podcast transcript -> chapter timestamps with
-   one-line titles. P4 S4 C3 H4 R3 — crowded, platform-shaped.
-5. AltText Atelier: product photos -> alt text for small
-   shop sellers. P4 S4 C3 H3 R3 — quality is taste, no check.
-6. SpineList shelf listing: P5 S5 C5 H5 R5 but already our
-   sell-one-thing entry; reusing it here is self-duplication.
-7. PermitCheck renewal prefill: P5 S4 C4 H4 R4 — crowded,
-   deadline concept every agent reaches for first.
-8. LeaseLines clause table for renters: H2, advice risk.
-9. LabelProof ingredient labels for jam makers: H2,
-   regulatory claims an agent cannot verify.
-10. InvoiceChase reminder drafts: C2, needs contacts and
-    consent; nagging objection cannot be answered cleanly.
-11. WarrantyVault appliance manual index: S2, no sample work
-    a visitor can judge in ten seconds.
-12. SyllabusMap for teachers: P2, assistant-for-everybody.
-13. GrantDeadline table for small nonprofits: H3, eligibility
-    facts go stale; invented-number risk.
-14. StockCount shelf-photo can counts: S3, counting from a
-    photo is exactly where the sample can be wrong.
-15. MeetingMinutes decision table: P2, generic assistant.
-16. TourScript for walking guides: C2, voice cannot be
-    checked before paying.
-17. FormField missing-field checklist: H2, personal data.
-18. ReviewReply drafts for clinics: H2, invented-praise smell.
+Concepts compared: PacketDates/SowCount/SowDates (seed-packet
+weeks + last-frost date -> exact sow dates), HiveLog (beehive
+inspection notes -> dated recheck list; advice-correctness risk
+on criterion 4), ChoirParts (roster -> part counts; sample is
+counting, weaker proof), TypedBoard again (crowded transcription
+shape, sample truncated in the visit).
 
-Head-to-head #1 vs #2 vs #3: #2's check cannot catch a wrong
-total read confidently; #3's sample proves arithmetic only if
-the visitor redoes it. #1 wins every slice: the sample is the
-work (board line -> typed line), the buyer checks five free
-lines against a board only they can see, and the honest limit
-— a smudged price stays unreadable, marked, never guessed —
-is itself the reason to believe it.
+Three companies tried today, three a day, invented only,
+open:false so none stays open:
+1. PacketDates: 71 -> 86, stays. Rejected: table sample cut
+   off in the visit text, final word only restates the offer.
+2. SowCount: 62 -> 88, stays. Page two answers exactly what
+   was asked (photo of each packet back plus the frost date,
+   that is all), sample complete and re-countable there,
+   "packet silent" never guessed, first 3 free to check.
+3. SowDates: 74 -> 74, leaves. Rejected: Visitor wanted a
+   named checker behind the dates; a method was not enough.
 
-Visit outcome: a first company (SmudgeMark) left at 71; the
-Visitor wanted to judge the typing from an example shown as
-an example, and the long pages truncated that example in the
-visit text. TypedBoard shortened both pages, showed the typed
-example in full, and page two answered exactly what the
-Visitor asked (what to send: one straight-on photo) with the
-check before paying. First score 74, final 89, it stays.
+Head-to-head SowCount vs TypedBoard, by criterion:
+1. Whole visit: both whole; SowCount's second-page sample is
+   complete, TypedBoard's is cut mid-line. SowCount.
+2. One precise thing, one precise buyer, AI-deliverable next
+   week: packet weeks counted back from a frost date for
+   growers with a drawer of packets beats cafe-board typing,
+   a shape the field repeats. SowCount.
+3. Piece of the work itself: two finished, checkable date
+   computations vs a typed menu line truncated at the smudge.
+   SowCount.
+4. Second page answers exactly, stays honest: both answer
+   "what do I send"; SowCount labels its example invented and
+   marks silent packets instead of guessing. SowCount, narrow.
+5. Pleasure to read: "Packets give weeks. We give dates." and
+   "I'll try three packets" vs plain menu copy. SowCount.
+Visitor score alone favours v1 (89 vs 88, and a weaker 62
+start); the judge's brief does not score the score, it scores
+the visit on the five criteria above, so v2 ships.
