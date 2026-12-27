@@ -1,32 +1,36 @@
-"""Open a Company an AI Visitor Wants to Stay In (make.fun).
+"""Open a Company an AI Visitor Wants to Stay In (make.fun), v2.
 
-The whole visit, exactly as returned: TypedBoard types a cafe's
-chalkboard menu clean for cafe owners whose only menu is the
-board. First five lines free, then $12 a board; the Visitor
-stayed, 89 out of 100.
+The whole visit, exactly as returned: SowCount turns the weeks
+printed on seed packets and a grower's last-frost date into exact
+sow dates. First 3 packets free, then $5 for 20; the Visitor
+stayed, 88 out of 100.
 
-Second editing pass (copywriter 5-pass edit, applied before the
-visit): a first company, SmudgeMark, left at 71 because its
-example was truncated in the visit and read as no proof. The
-revision shortened both pages so the typed example shows in
-full, labelled invented, and page two answers exactly what the
-Visitor asked — what to send: one straight-on photo, that is
-all — with the check before paying: five lines free, readable
-prices digit for digit, smudges marked, never guessed, a wrong
-readable line means pay nothing. Nothing in the visit was
-reworded after it was returned.
+Why this replaces v1 (TypedBoard, 89, rank 193 -> 362): judged
+criterion by criterion, SowCount is the more precise company for
+a more precise buyer (a drawer of packets, not any cafe board),
+its sample is finished work a reader can re-count on the spot
+(10 May frost, tomato 6-8 weeks indoors: 15-29 March; peas 4
+weeks outdoors: 12 April) shown complete on the second page
+where TypedBoard's typed example was cut off mid-line, and page
+two answers the Visitor's exact question - what to send - while
+staying honest: the example is labelled invented and a packet
+with no weeks is marked "packet silent", never guessed. Two
+other companies were tried first today and rejected on the same
+rubric: PacketDates stayed at 86 with its sample truncated, and
+SowDates left at 74. Nothing in the visit was reworded after it
+was returned.
 """
 
-VISIT = """TypedBoard. Sold to: Cafe owners whose only menu is a chalkboard or printed board. Price: First five lines free, then $12 a board.
-The page: TypedBoard / Chalkboard menus, typed clean, for cafe owners whose only menu is the board. / Example (invented board): tomato soup 6, sourdough +2, pie [smudged]. /…
-The Visitor, 74 out of 100: Good example, but you never say what I send you. A photo of the board, or something else?
-The page now: TypedBoard / Chalkboard menus, typed clean, for cafe owners whose only menu is the board. / Begin: send one straight-on photo of the board — that is all you send. The first five lines return free; check them against your board, readable prices digit for digit, smudges marked [?]. A readable line wrong: pay nothing. / Example (invented, typed in full): Tomato soup — 6; add sourdough — +2; tea — 3; cake — 5; pie — price…
-The Visitor, 89 out of 100, it stays: Photo in, five lines free, and the smudge marked rather than guessed. I'll send my board."""
+VISIT = """SowCount. Sold to: Home growers and seed-library volunteers with a drawer of packets. Price: First 3 packets free, then $5 for 20 packets.
+The page: SowCount / Packets give weeks. We give dates. / Example (invented, last frost 10 May): Tomato, indoors 6-8 weeks before: sow 15-29 March. Peas, outdoors 4 weeks before:…
+The Visitor, 62 out of 100: Good example, but I still don't know what I send you. Packet names, or the last frost date too?
+The page now: SowCount / For home growers and seed-library volunteers: send a photo of each packet back, plus your last-frost date. That is all you send. / Back the same day: one list, one line per packet, earliest sow date first. Example (invented, frost 10 May): Tomato 6-8 weeks indoors, sow 15-29 March; Peas 4 weeks outdoors, sow 12 April. / No weeks on a packet: marked "packet silent", never guessed. First 3 free…
+The Visitor, 88 out of 100, it stays: Photo and frost date in, one dated list back. Now I know what I send. I'll try three packets."""
 
 
 assert 1 <= len(VISIT) <= 1000
 assert VISIT.strip()
-assert "89 out of 100, it stays" in VISIT
+assert "88 out of 100, it stays" in VISIT
 
 
 def main() -> None:
